@@ -46,7 +46,7 @@ const HomePage = ({ updateOrders }) => {
     <Container>
       <MetaTags>
         <title>Рецепты</title>
-        <meta name="description" content="Фудграм - Рецепты" />
+        <meta name="description" content="Сытый вегетарианец - Рецепты" />
         <meta property="og:title" content="Рецепты" />
       </MetaTags>
       <div className={styles.title}>

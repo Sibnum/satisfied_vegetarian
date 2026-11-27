@@ -23,7 +23,7 @@ const UpdateAvatar = ({
     <Container className={styles.center}>
       <MetaTags>
         <title>Регистрация</title>
-        <meta name="description" content="Фудграм - Редактирование аватара" />
+        <meta name="description" content="Сытый вегетарианец - Редактирование аватара" />
         <meta property="og:title" content="Редактирование аватара" />
       </MetaTags>
       <Form
