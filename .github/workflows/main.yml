@@ -123,6 +123,8 @@ jobs:
             cd satisfied_vegetarian
             docker compose pull
             docker compose up -d
+            docker compose ps
+            docker compose exec -T frontend ls /app/build
       - name: Cleanup old Docker resources
         uses: appleboy/ssh-action@v1.0.3
         with:
