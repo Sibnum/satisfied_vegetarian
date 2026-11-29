@@ -16,7 +16,7 @@ const ResetPassword = ({ onPasswordReset }) => {
     <Container className={styles.center}>
       <MetaTags>
         <title>Войти на сайт</title>
-        <meta name="description" content="Фудграм - Сброс пароля" />
+        <meta name="description" content="Сытый вегетарианец - Сброс пароля" />
         <meta property="og:title" content="Сброс пароля" />
       </MetaTags>
       <Form

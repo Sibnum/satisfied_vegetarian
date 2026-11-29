@@ -151,7 +151,7 @@ const RecipeEdit = ({ onItemDelete }) => {
       <Container>
         <MetaTags>
           <title>Редактирование рецепта</title>
-          <meta name="description" content="Фудграм - Редактирование рецепта" />
+          <meta name="description" content="Сытый вегетарианец - Редактирование рецепта" />
           <meta property="og:title" content="Редактирование рецепта" />
         </MetaTags>
         <Title title="Редактирование рецепта" />

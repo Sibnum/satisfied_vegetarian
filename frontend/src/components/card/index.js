@@ -100,7 +100,7 @@ const Card = ({
               </>
             ) : (
               <>
-                <Icons.PlusIcon /> Добавить в покупки
+                <Icons.PlusIcon /> Ингредиенты для покупок
               </>
             )}
           </Button>

@@ -120,7 +120,7 @@ const RecipeCreate = ({ onEdit }) => {
       <Container>
         <MetaTags>
           <title>Создание рецепта</title>
-          <meta name="description" content="Фудграм - Создание рецепта" />
+          <meta name="description" content="Сытый вегетарианец - Создание рецепта" />
           <meta property="og:title" content="Создание рецепта" />
         </MetaTags>
         <Title title="Создание рецепта" />
