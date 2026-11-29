@@ -3,7 +3,6 @@ volumes:
   postgres_data:
   static_value:
   media_value:
-  frontend_static:
 
 services:
   db:
@@ -39,8 +38,6 @@ services:
   frontend:
     image: sibnum/satisfied_vegetarian-frontend:latest
     container_name: satisfied_vegetarian-frontend
-    volumes:
-      - frontend_static:/app/build
     env_file:
       - .env
     depends_on:
@@ -59,7 +56,6 @@ services:
       - ./docs/:/usr/share/nginx/html/api/docs/
       - static_value:/var/html/static/
       - media_value:/var/html/media/
-      - frontend_static:/usr/share/nginx/html
       - /etc/letsencrypt:/etc/letsencrypt:ro
     depends_on:
       - backend

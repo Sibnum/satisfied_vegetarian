@@ -93,8 +93,8 @@ const UserPage = ({ updateOrders }) => {
             name="description"
             content={
               user
-                ? `Фудграм - ${user.first_name} ${user.last_name}`
-                : "Фудграм - Страница пользователя"
+                ? `Сытый вегетарианец - ${user.first_name} ${user.last_name}`
+                : "Сытый вегетарианец - Страница пользователя"
             }
           />
           <meta

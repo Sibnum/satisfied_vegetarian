@@ -9,6 +9,8 @@ COPY . ./
 
 RUN npm run build
 
-RUN npm install -g http-server
+RUN npm install -g serve@14
 
-CMD ["http-server", "-p", "8000", "/app/build"]
+EXPOSE 8000
+
+CMD ["serve", "-s", "build", "-l", "8000"]
