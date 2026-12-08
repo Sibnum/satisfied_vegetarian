@@ -14,7 +14,8 @@
 .headerLogo {
   max-width: 154px;
   position: relative;
-  bottom: 12px;
+  bottom: 0;
+  left: 10px;
 }
 
 .headerLink {
