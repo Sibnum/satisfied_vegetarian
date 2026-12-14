@@ -22,7 +22,6 @@ import {
   NotFound,
   UpdateAvatar,
   ResetPassword,
-  // Technologies,
 } from "./pages";
 
 import { AuthContext, UserContext } from "./contexts";
@@ -300,11 +299,6 @@ function App() {
 
             <Route exact path="/reset-password">
               <ResetPassword onPasswordReset={onPasswordReset} />
-            </Route>
-
-            <Route exact path="/technologies">
-              <NotFound />
-              {/* <Technologies component={Technologies}/> */}
             </Route>
 
             <Route exact path="/recipes">
