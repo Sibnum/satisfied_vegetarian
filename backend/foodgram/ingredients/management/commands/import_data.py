@@ -3,6 +3,7 @@
 
 Этот скрипт читает CSV файл из директории foodgram/data/ и сохраняет данные в
 соответствующие модели Django.
+Полное заполнение срабатывает только при пустой БД, в дальнейшем игронирует.
 
 Пример использования:
     python manage.py import_data
@@ -32,9 +33,23 @@ class Command(BaseCommand):
             default=str(DATA_DIR / 'ingredients.csv'),
             help='Путь к CSV-файлу с ингредиентами',
         )
+        parser.add_argument(
+            '--force',
+            action='store_true',
+            help='Импортировать даже если в БД уже есть ингредиенты',
+        )
 
     def handle(self, *args, **options):
         """Импортирует ингредиенты."""
+        if Ingredient.objects.exists() and not options['force']:
+            self.stdout.write(
+                self.style.WARNING(
+                    'В БД уже есть ингредиенты — импорт пропущен. '
+                    'Данные управляются через админку. '
+                    'Для принудительного импорта используйте --force.'
+                )
+            )
+            return
         file_path = options['path']
         self._import_from_csv(file_path)
 
