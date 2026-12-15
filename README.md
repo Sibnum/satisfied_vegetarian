@@ -4,7 +4,6 @@
 
 Я в Мессенжере - https://yandex.ru/chat/p/5d26eb14-3049-4995-9fb8-40bd1df0e6c6?utm_source=invite
     Телеграм - https://t.me/Sibnum
-    MAКС - 
 
 ## Описание проекта
 

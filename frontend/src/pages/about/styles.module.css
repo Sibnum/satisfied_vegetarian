@@ -53,6 +53,15 @@
 .textLink {
   color: #4a61dd;
   text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  vertical-align: middle;
+}
+
+.githubIcon {
+  fill: currentColor;
+  flex-shrink: 0;
 }
 
 @media screen and (max-width: 950px) {
