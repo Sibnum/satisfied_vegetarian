@@ -167,6 +167,13 @@ docker exec -it foodgram_backend python manage.py import_data
 docker exec -it foodgram_backend python manage.py createsuperuser
 ```
 
+## Ручное копирование БД для восстановления из .dump
+
+Выполнить команду из каталога .../infra/
+```bash
+docker exec satisfied_vegetarian-db \ pg_dump -U foodgram_user -d foodgram -F c > backup_$(date +%F).dump
+```
+
 ## Авторы
 
 **Sibnum** – разработчик проекта.
