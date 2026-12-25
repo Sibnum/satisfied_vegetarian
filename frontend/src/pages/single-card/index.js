@@ -96,7 +96,7 @@ const SingleCard = ({ loadItem, updateOrders }) => {
       <Container>
         <MetaTags>
           <title>{name}</title>
-          <meta name="description" content={`Фудграм - ${name}`} />
+          <meta name="description" content={`Сытый вегетарианец - ${name}`} />
           <meta property="og:title" content={name} />
         </MetaTags>
         <div className={styles["single-card"]}>
